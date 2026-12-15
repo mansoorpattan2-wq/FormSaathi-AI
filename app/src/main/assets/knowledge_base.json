@@ -1,0 +1,620 @@
+{
+  "version": "1.1",
+  "authorityProfiles": [
+    {
+      "id": "tg_meeseva",
+      "name": {
+        "en": "Telangana Revenue (MeeSeva)",
+        "te": "తెలంగాణ రెవెన్యూ (మీసేవ)",
+        "hi": "तेलंगाना राजस्व (मीसेवा)"
+      },
+      "portalName": "Telangana MeeSeva Portal",
+      "sourceUrl": "https://ts.meeseva.telangana.gov.in/",
+      "lastVerifiedDate": "2026-12-01",
+      "note": {
+        "en": "Standard MeeSeva checklist. Local Tahsildar / MRO may ask for additional income proof during field verification.",
+        "te": "ప్రామాణిక మీసేవ జాబితా. క్షేత్ర స్థాయి తనిఖీలో తహసీల్దార్ అదనపు ఆదాయ రుజువు అడగవచ్చు.",
+        "hi": "मानक मीसेवा सूची। स्थानीय तहसीलदार / एमआरओ सत्यापन के समय अतिरिक्त आय प्रमाण मांग सकते हैं।"
+      }
+    },
+    {
+      "id": "ap_sachivalayam",
+      "name": {
+        "en": "Andhra Pradesh (Grama/Ward Sachivalayam)",
+        "te": "ఆంధ్రప్రదేశ్ (గ్రామ/వార్డు సచివాలయం)",
+        "hi": "आंध्र प्रदेश (ग्राम/वार्ड सचिवालय)"
+      },
+      "portalName": "AP Grama/Ward Sachivalayam",
+      "sourceUrl": "https://gramasachivalayam.ap.gov.in/",
+      "lastVerifiedDate": "2026-12-01",
+      "note": {
+        "en": "Rice Card / Household mapping is commonly checked at Sachivalayam counters alongside Aadhaar and address proof.",
+        "te": "సచివాలయ కౌంటర్లలో ఆధార్ మరియు చిరునామాతో పాటు రైస్ కార్డు వివరాలు సాధారణంగా పరిశీలిస్తారు.",
+        "hi": "सचिवालय काउंटरों पर आधार और पते के प्रमाण के साथ राइस कार्ड विवरण सामान्यतः जांचा जाता है।"
+      }
+    },
+    {
+      "id": "general_tehsildar",
+      "name": {
+        "en": "General State Revenue / Tehsildar",
+        "te": "సాధారణ రాష్ట్ర రెవెన్యూ / తహసీల్దార్",
+        "hi": "सामान्य राज्य राजस्व / तहसीलदार"
+      },
+      "portalName": "National Government Services Portal",
+      "sourceUrl": "https://services.india.gov.in/",
+      "lastVerifiedDate": "2026-12-01",
+      "note": {
+        "en": "General guidance across Indian states. Always verify exact state portal enclosures at your local Tehsil / CSC desk.",
+        "te": "అన్ని రాష్ట్రాలకు సాధారణ మార్గదర్శిని. మీ స్థానిక తహసీల్దార్ కార్యాలయ నియమాలను తప్పక నిర్ధారించుకోండి.",
+        "hi": "भारतीय राज्यों के लिए सामान्य मार्गदर्शन। अपने स्थानीय तहसील / जनसेवा केंद्र पर राज्य पोर्टल के नियम अवश्य जांचें।"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "id": "income_certificate",
+      "supported": true,
+      "title": {
+        "en": "Income Certificate Application",
+        "te": "ఆదాయ ధృవీకరణ పత్రం దరఖాస్తు",
+        "hi": "आय प्रमाण पत्र आवेदन"
+      },
+      "department": {
+        "en": "Revenue Department • Tehsildar / Citizen Service Center",
+        "te": "రెవెన్యూ శాఖ • తహసీల్దార్ / పౌర సేవా కేంద్రం",
+        "hi": "राजस्व विभाग • तहसीलदार / नागरिक सेवा केंद्र"
+      },
+      "description": {
+        "en": "Official certificate stating your family's total annual income for scholarships, welfare schemes, and fee reimbursement.",
+        "te": "విద్యార్థి స్కాలర్‌షిప్‌లు, సంక్షేమ పథకాలు మరియు ఫీజు రీయింబర్స్‌మెంట్ కోసం మీ కుటుంబ వార్షిక ఆదాయాన్ని నిర్ధారించే పత్రం.",
+        "hi": "छात्रवृत्ति, कल्याणकारी योजनाओं और शुल्क प्रतिपूर्ति के लिए आपके परिवार की कुल वार्षिक आय बताने वाला आधिकारिक प्रमाण पत्र।"
+      },
+      "estimatedTime": {
+        "en": "7–15 working days (varies by state)",
+        "te": "7–15 పని దినాలు (రాష్ట్రాన్ని బట్టి మారుతుంది)",
+        "hi": "7–15 कार्य दिवस (राज्य के अनुसार)"
+      },
+      "detectionKeywords": [
+        "income certificate",
+        "annual income",
+        "family income",
+        "tehsildar",
+        "tahsildar",
+        "meeseva",
+        "sachivalayam",
+        "revenue department",
+        "occupation",
+        "ration card",
+        "aadhaar"
+      ],
+      "fields": [
+        {
+          "id": "applicant_name",
+          "required": true,
+          "inputType": "text",
+          "ocrAliases": [
+            "applicant name",
+            "name of applicant",
+            "full name",
+            "name of the applicant",
+            "applicant full name"
+          ],
+          "label": {
+            "en": "Applicant Full Name",
+            "te": "దరఖాస్తుదారుని పూర్తి పేరు",
+            "hi": "आवेदक का पूरा नाम"
+          },
+          "explanation": {
+            "en": "Write the full legal name of the person who needs the Income Certificate, matching their identity proof (such as Aadhaar).",
+            "te": "ఆదాయ ధృవీకరణ పత్రం అవసరమైన వ్యక్తి యొక్క పూర్తి పేరును గుర్తింపు పత్రంలో (ఆధార్) ఉన్నట్లుగా సరిగ్గా రాయండి.",
+            "hi": "जिस व्यक्ति को आय प्रमाण पत्र चाहिए, उसका पूरा कानूनी नाम पहचान पत्र (जैसे आधार कार्ड) के अनुसार लिखें।"
+          },
+          "example": {
+            "en": "Ramesh Kumar Goud",
+            "te": "రమేష్ కుమార్ గౌడ్ (Ramesh Kumar Goud)",
+            "hi": "रमेश कुमार गौड़ (Ramesh Kumar Goud)"
+          },
+          "tip": {
+            "en": "Avoid nicknames or initials-only names; spelling mismatch with identity records can delay verification.",
+            "te": "సంక్షిప్త నామాలు రాయకండి. గుర్తింపు పత్రంలోని స్పెల్లింగ్‌నే వాడండి.",
+            "hi": "उपनाम या केवल शुरुआती अक्षर न लिखें; पहचान पत्र से नाम अलग होने पर सत्यापन में देरी हो सकती है।"
+          },
+          "voiceScript": {
+            "en": "Applicant Full Name. Write the full name of the person applying for the income certificate, matching their identity card. For example, Ramesh Kumar Goud.",
+            "te": "దరఖాస్తుదారుని పూర్తి పేరు. ఆదాయ ధృవీకరణ పత్రం కోసం దరఖాస్తు చేస్తున్న వ్యక్తి పూర్తి పేరును ఆధార్ కార్డులో ఉన్నట్లుగానే రాయండి.",
+            "hi": "आवेदक का पूरा नाम। आय प्रमाण पत्र के लिए आवेदन करने वाले व्यक्ति का पूरा नाम बिल्कुल आधार कार्ड के अनुसार लिखें।"
+          }
+        },
+        {
+          "id": "parent_spouse_name",
+          "required": true,
+          "inputType": "text",
+          "ocrAliases": [
+            "father name",
+            "father's name",
+            "husband name",
+            "father / husband name",
+            "father/husband name",
+            "parent name",
+            "s/o",
+            "d/o",
+            "w/o"
+          ],
+          "label": {
+            "en": "Father / Husband Name",
+            "te": "తండ్రి / భర్త పేరు",
+            "hi": "पिता / पति का नाम"
+          },
+          "explanation": {
+            "en": "Enter your father's full name (or spouse's name if applicable and listed on your identity or household record).",
+            "te": "మీ తండ్రి పూర్తి పేరును రాయండి (లేదా కుటుంబ రికార్డులో ఉన్న భర్త పేరు రాయండి).",
+            "hi": "अपने पिता का पूरा नाम लिखें (या पहचान/राशन कार्ड में दर्ज होने पर जीवनसाथी का नाम लिखें)।"
+          },
+          "example": {
+            "en": "Srinivas Rao",
+            "te": "శ్రీనివాస్ రావు (Srinivas Rao)",
+            "hi": "श्रीनिवास राव (Srinivas Rao)"
+          },
+          "tip": {
+            "en": "Write the full name clearly without honorific prefixes unless the printed form specifically asks for them.",
+            "te": "శ్రీ లేదా గారు వంటి పదాలు లేకుండా పూర్తి పేరు స్పష్టంగా రాయండి.",
+            "hi": "श्री या अन्य उपाधि के बिना पूरा नाम स्पष्ट लिखें।"
+          },
+          "voiceScript": {
+            "en": "Father or Husband Name. Enter your father's full name, or spouse name if listed on your household card. For example, Srinivas Rao.",
+            "te": "తండ్రి లేదా భర్త పేరు. మీ తండ్రి పూర్తి పేరు, లేదా వివాహితులైతే భర్త పేరును మీ కార్డు ప్రకారం రాయండి.",
+            "hi": "पिता या पति का नाम। अपने पिता का पूरा नाम, या राशन कार्ड के अनुसार पति का नाम लिखें।"
+          }
+        },
+        {
+          "id": "aadhaar_number",
+          "required": true,
+          "inputType": "digits_12",
+          "ocrAliases": [
+            "aadhaar number",
+            "aadhar number",
+            "aadhaar no",
+            "uid number",
+            "uidai"
+          ],
+          "label": {
+            "en": "Aadhaar Number (12 Digits)",
+            "te": "ఆధార్ నంబర్ (12 అంకెలు)",
+            "hi": "आधार संख्या (12 अंक)"
+          },
+          "explanation": {
+            "en": "Enter the 12-digit Aadhaar number if requested on your form. FormSaathi keeps this number strictly on your device and never uploads it.",
+            "te": "ఫారంలో అడిగినట్లయితే 12 అంకెల ఆధార్ నంబర్ రాయండి. FormSaathi ఈ నంబర్‌ను మీ ఫోన్‌లోనే సురక్షితంగా ఉంచుతుంది.",
+            "hi": "फॉर्म में पूछे जाने पर 12 अंकों का आधार नंबर लिखें। FormSaathi यह जानकारी केवल आपके डिवाइस पर रखता है।"
+          },
+          "example": {
+            "en": "4829 1034 7712",
+            "te": "4829 1034 7712",
+            "hi": "4829 1034 7712"
+          },
+          "tip": {
+            "en": "Double-check all 12 digits carefully before submission; a single digit error can stall verification.",
+            "te": "12 అంకెలను జాగ్రత్తగా తనిఖీ చేయండి. ఒక్క అంకె తప్పు అయినా ధృవీకరణ ఆగిపోవచ్చు.",
+            "hi": "सभी 12 अंकों को ध्यान से जांचें; एक गलत अंक से सत्यापन रुक सकता है।"
+          },
+          "voiceScript": {
+            "en": "Aadhaar Number. Enter the 12-digit Aadhaar number carefully without missing any digits.",
+            "te": "ఆధార్ నంబర్. మీ 12 అంకెల ఆధార్ నంబర్‌ను ఏ అంకె తప్పు లేకుండా జాగ్రత్తగా రాయండి.",
+            "hi": "आधार संख्या। अपना 12 अंकों का आधार नंबर बिना किसी गलती के ध्यानपूर्वक लिखें।"
+          }
+        },
+        {
+          "id": "ration_card_number",
+          "required": false,
+          "inputType": "text",
+          "ocrAliases": [
+            "ration card",
+            "ration card no",
+            "rice card",
+            "food security card",
+            "fsc number"
+          ],
+          "label": {
+            "en": "Ration / Food Security Card No.",
+            "te": "రేషన్ / రైస్ కార్డ్ నంబర్",
+            "hi": "राशन / खाद्य सुरक्षा कार्ड नंबर"
+          },
+          "explanation": {
+            "en": "Enter your family Ration Card, Rice Card, or Food Security Card number if your household holds one.",
+            "te": "మీ కుటుంబానికి రేషన్ కార్డు, రైస్ కార్డు లేదా ఫుడ్ సెక్యూరిటీ కార్డు ఉంటే ఆ నంబర్ రాయండి.",
+            "hi": "यदि आपके परिवार के पास राशन या खाद्य सुरक्षा कार्ड है, तो उसका नंबर लिखें।"
+          },
+          "example": {
+            "en": "WAP1234567890",
+            "te": "WAP1234567890",
+            "hi": "WAP1234567890"
+          },
+          "tip": {
+            "en": "If your family does not have a Ration Card, leave blank or write 'Not Applicable' and provide another address proof.",
+            "te": "రేషన్ కార్డు లేకపోతే 'లేదు' అని రాసి, వేరే చిరునామా రుజువు జత చేయండి.",
+            "hi": "यदि राशन कार्ड नहीं है, तो 'लागू नहीं' लिखें और पते का अन्य प्रमाण संलग्न करें।"
+          },
+          "voiceScript": {
+            "en": "Ration or Food Security Card Number. Write your family ration card number if you have one, or write Not Applicable.",
+            "te": "రేషన్ లేదా రైస్ కార్డ్ నంబర్. మీకు రేషన్ కార్డు ఉంటే ఆ నంబర్ రాయండి, లేకపోతే వేరే చిరునామా రుజువు జత చేయండి.",
+            "hi": "राशन कार्ड नंबर। यदि परिवार का राशन कार्ड है तो नंबर लिखें, अन्यथा पते का दूसरा प्रमाण लगाएं।"
+          }
+        },
+        {
+          "id": "residential_address",
+          "required": true,
+          "inputType": "multiline",
+          "ocrAliases": [
+            "residential address",
+            "address",
+            "present address",
+            "village / town",
+            "mandal",
+            "tehsil",
+            "district"
+          ],
+          "label": {
+            "en": "Residential Address & Mandal/Tehsil",
+            "te": "నివాస చిరునామా & మండలం",
+            "hi": "निवास पता एवं तहसील"
+          },
+          "explanation": {
+            "en": "Write your current house number, street/ward, village or town, Mandal/Tehsil, District, and PIN code.",
+            "te": "మీ ఇంటి నంబర్, వీధి, గ్రామం లేదా పట్టణం, మండలం, జిల్లా మరియు పిన్ కోడ్ పూర్తిగా రాయండి.",
+            "hi": "अपना मकान नंबर, गली, गांव या शहर, तहसील, जिला और पिन कोड सहित पूरा वर्तमान पता लिखें।"
+          },
+          "example": {
+            "en": "H.No 4-12, Gandhi Nagar, Suryapet Mandal, Telangana - 508213",
+            "te": "ఇంటి నం. 4-12, గాంధీ నగర్, సూర్యాపేట మండలం - 508213",
+            "hi": "मकान नं. 4-12, गांधी नगर, सूर्यपेट तहसील - 508213"
+          },
+          "tip": {
+            "en": "Submit at the Revenue / Tehsildar jurisdiction that covers this residential address.",
+            "te": "ఈ చిరునామా పరిధిలోకి వచ్చే తహసీల్దార్ కార్యాలయంలోనే దరఖాస్తు సమర్పించండి.",
+            "hi": "सुनिश्चित करें कि यह पता उसी राजस्व / तहसील कार्यालय के क्षेत्र में आता हो जहाँ आप आवेदन कर रहे हैं।"
+          },
+          "voiceScript": {
+            "en": "Residential Address. Write your full current address including house number, street, village or town, mandal or tehsil, district, and PIN code.",
+            "te": "నివాస చిరునామా. మీ ఇంటి నంబర్, గ్రామం, మండలం, జిల్లా మరియు పిన్ కోడ్ వివరాలతో పూర్తి చిరునామా రాయండి.",
+            "hi": "निवास पता। मकान नंबर, गांव या शहर, तहसील, जिला और पिन कोड सहित अपना पूरा वर्तमान पता लिखें।"
+          }
+        },
+        {
+          "id": "occupation",
+          "required": true,
+          "inputType": "text",
+          "ocrAliases": [
+            "occupation",
+            "source of income",
+            "profession",
+            "employment",
+            "nature of work"
+          ],
+          "label": {
+            "en": "Occupation / Source of Income",
+            "te": "వృత్తి / ఆదాయ వనరు",
+            "hi": "व्यवसाय / आय का स्रोत"
+          },
+          "explanation": {
+            "en": "State the primary livelihood of the earning family member(s), such as Agriculture, Daily Wage, Salaried Employee, or Small Business.",
+            "te": "కుటుంబంలో సంపాదించే వారి ప్రధాన వృత్తిని రాయండి (ఉదాహరణకు: వ్యవసాయం, కూలి పని, ఉద్యోగం లేదా వ్యాపారం).",
+            "hi": "परिवार के कमाने वाले सदस्य का मुख्य व्यवसाय लिखें, जैसे कृषि, दैनिक मजदूरी, नौकरी या छोटा व्यापार।"
+          },
+          "example": {
+            "en": "Private Shop Assistant / Agriculture",
+            "te": "వ్యవసాయం / ప్రైవేట్ ఉద్యోగి",
+            "hi": "कृषि / निजी कर्मचारी"
+          },
+          "tip": {
+            "en": "For dependent students, also note the parent or guardian's occupation because family income is assessed.",
+            "te": "మీరు విద్యార్థి అయితే, తల్లిదండ్రుల లేదా సంరక్షకుల వృత్తిని స్పష్టంగా పేర్కొనండి.",
+            "hi": "यदि आवेदक छात्र है, तो माता-पिता या अभिभावक का व्यवसाय भी लिखें क्योंकि पारिवारिक आय देखी जाती है।"
+          },
+          "voiceScript": {
+            "en": "Occupation or Source of Income. State how your family earns its livelihood, such as agriculture, private job, daily wage, or small business.",
+            "te": "వృత్తి లేదా ఆదాయ వనరు. మీ కుటుంబం ఆదాయం ఎలా వస్తుందో రాయండి — ఉదాహరణకు వ్యవసాయం, ప్రైవేట్ ఉద్యోగం లేదా వ్యాపారం.",
+            "hi": "व्यवसाय या आय का स्रोत। बताएं कि आपके परिवार की आय कैसे होती है, जैसे कृषि, नौकरी या छोटा व्यापार।"
+          }
+        },
+        {
+          "id": "annual_income",
+          "required": true,
+          "inputType": "currency",
+          "ocrAliases": [
+            "annual income",
+            "total annual income",
+            "family income",
+            "yearly income",
+            "income per annum",
+            "total family income"
+          ],
+          "label": {
+            "en": "Total Annual Family Income (₹)",
+            "te": "మొత్తం వార్షిక కుటుంబ ఆదాయం (₹)",
+            "hi": "कुल वार्षिक पारिवारिक आय (₹)"
+          },
+          "explanation": {
+            "en": "Enter the combined 12-month yearly income of all earning members in your family (in Rupees), not just one month's earnings.",
+            "te": "కుటుంబంలోని అందరి 12 నెలల మొత్తం వార్షిక ఆదాయాన్ని రూపాయలలో రాయండి (ఒక నెల ఆదాయం కాదు).",
+            "hi": "परिवार के सभी कमाने वाले सदस्यों की पूरे 12 महीनों की कुल वार्षिक आय रुपये में लिखें (मासिक आय नहीं)।"
+          },
+          "example": {
+            "en": "144000 (Rs. One Lakh Forty-Four Thousand)",
+            "te": "144000 (రూ. లక్ష నలభై నాలుగు వేలు)",
+            "hi": "144000 (एक लाख चौवालीस हजार रुपये)"
+          },
+          "tip": {
+            "en": "Multiply monthly earnings by 12 and include all household earners to avoid under-reporting or rejection.",
+            "te": "నెల ఆదాయాన్ని 12తో గుణించి మొత్తం కుటుంబ వార్షిక ఆదాయం రాయండి.",
+            "hi": "मासिक आय को 12 से गुणा करें और परिवार के सभी कमाने वाले सदस्यों की आय जोड़ें।"
+          },
+          "voiceScript": {
+            "en": "Total Annual Family Income. Write the combined yearly income of your household for 12 months, not monthly income. For example, 1,44,000 rupees.",
+            "te": "మొత్తం వార్షిక కుటుంబ ఆదాయం. ఒక నెల ఆదాయం కాకుండా, 12 నెలల పూర్తి కుటుంబ ఆదాయాన్ని రూపాయలలో రాయండి.",
+            "hi": "कुल वार्षिक पारिवारिक आय। एक महीने की नहीं, बल्कि पूरे परिवार की 12 महीनों की कुल वार्षिक आय लिखें।"
+          }
+        },
+        {
+          "id": "purpose",
+          "required": true,
+          "inputType": "text",
+          "ocrAliases": [
+            "purpose",
+            "purpose of certificate",
+            "reason for application",
+            "required for"
+          ],
+          "label": {
+            "en": "Purpose of Certificate",
+            "te": "ధృవీకరణ పత్రం ఉద్దేశ్యం",
+            "hi": "प्रमाण पत्र का उद्देश्य"
+          },
+          "explanation": {
+            "en": "State the specific reason you need this certificate—such as Scholarship, Fee Reimbursement, Welfare Scheme, or Educational Admission.",
+            "te": "ఈ ఆదాయ ధృవీకరణ పత్రం ఎందుకు అవసరమో స్పష్టంగా రాయండి — ఉదాహరణకు స్కాలర్‌షిప్, ఫీజు రీయింబర్స్‌మెంట్ లేదా ప్రభుత్వ పథకం.",
+            "hi": "स्पष्ट कारण लिखें कि यह प्रमाण पत्र क्यों चाहिए — जैसे छात्रवृत्ति, शुल्क प्रतिपूर्ति, या सरकारी कल्याण योजना।"
+          },
+          "example": {
+            "en": "College Scholarship & Fee Reimbursement",
+            "te": "కళాశాల స్కాలర్‌షిప్ & ఫీజు రీయింబర్స్‌మెంట్",
+            "hi": "कॉलेज छात्रवृत्ति एवं शुल्क प्रतिपूर्ति"
+          },
+          "tip": {
+            "en": "Avoid vague entries like 'Personal'; state the exact scheme or institution need.",
+            "te": "'వ్యక్తిగత అవసరం' అని కాకుండా స్పష్టమైన కారణం రాయండి.",
+            "hi": "'व्यक्तिगत कार्य' के बजाय स्पष्ट योजना या शैक्षणिक उद्देश्य लिखें।"
+          },
+          "voiceScript": {
+            "en": "Purpose of Certificate. Clearly state why you need the income certificate, such as College Scholarship and Fee Reimbursement.",
+            "te": "ధృవీకరణ పత్రం ఉద్దేశ్యం. ఈ పత్రం మీకు ఎందుకు అవసరమో స్పష్టంగా రాయండి.",
+            "hi": "प्रमाण पत्र का उद्देश्य। स्पष्ट लिखें कि आपको यह प्रमाण पत्र किस काम के लिए चाहिए।"
+          }
+        }
+      ],
+      "requiredDocuments": [
+        {
+          "id": "doc_application_form",
+          "mandatoryRule": "always",
+          "verificationStatus": "verified",
+          "issuingAuthority": "State Revenue Department (MeeSeva / Sachivalayam / Tehsil)",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "Signed Application Form & Self-Declaration",
+            "te": "సంతకం చేసిన దరఖాస్తు ఫారం & స్వయం ధృవీకరణ",
+            "hi": "हस्ताक्षरित आवेदन पत्र एवं स्व-घोषणा पत्र"
+          },
+          "description": {
+            "en": "Completed Income Certificate application form signed by the applicant (or parent/guardian for minors).",
+            "te": "దరఖాస్తుదారు (మైనర్ అయితే తల్లిదండ్రులు) సంతకం చేసిన ఆదాయ ధృవీకరణ దరఖాస్తు ఫారం.",
+            "hi": "आवेदक (नाबालिग होने पर माता-पिता/अभिभावक) द्वारा हस्ताक्षरित आवेदन पत्र।"
+          },
+          "whereToGet": {
+            "en": "MeeSeva / Sachivalayam / Tehsil counter or official state citizen portal",
+            "te": "మీసేవ / సచివాలయం / తహసీల్దార్ కార్యాలయం లేదా అధికారిక పోర్టల్",
+            "hi": "जनसेवा केंद्र / मीसेवा / तहसील काउंटर या राज्य नागरिक पोर्टल"
+          }
+        },
+        {
+          "id": "doc_aadhaar",
+          "mandatoryRule": "always",
+          "verificationStatus": "verified",
+          "issuingAuthority": "State Revenue Department / Citizen Service Centers",
+          "sourceUrl": "https://services.india.gov.in/",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "Identity Proof (Aadhaar Card / Voter ID)",
+            "te": "గుర్తింపు రుజువు (ఆధార్ కార్డు / ఓటరు ఐడీ)",
+            "hi": "पहचान प्रमाण (आधार कार्ड / मतदाता पहचान पत्र)"
+          },
+          "description": {
+            "en": "Photocopy of government-issued photo identity proof for the applicant.",
+            "te": "దరఖాస్తుదారుని ప్రభుత్వ గుర్తింపు కార్డు జిరాక్స్ కాపీ.",
+            "hi": "आवेदक के सरकारी फोटो पहचान पत्र की फोटोकॉपी।"
+          },
+          "whereToGet": {
+            "en": "Original Aadhaar card or e-Aadhaar from uidai.gov.in (or Voter ID)",
+            "te": "అసలు ఆధార్ కార్డు, uidai.gov.in లేదా ఓటరు ఐడీ",
+            "hi": "मूल आधार कार्ड, uidai.gov.in से ई-आधार या मतदाता पहचान पत्र"
+          }
+        },
+        {
+          "id": "doc_ration_card",
+          "mandatoryRule": "always_or_family",
+          "verificationStatus": "verified",
+          "issuingAuthority": "Telangana MeeSeva / AP Sachivalayam / State Revenue",
+          "sourceUrl": "https://ts.meeseva.telangana.gov.in/",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "Ration Card / Rice Card / Food Security Card",
+            "te": "రేషన్ కార్డు / రైస్ కార్డు / ఫుడ్ సెక్యూరిటీ కార్డు",
+            "hi": "राशन कार्ड / राइस कार्ड / खाद्य सुरक्षा कार्ड"
+          },
+          "description": {
+            "en": "Copy showing family members and household details (commonly required as baseline family/address record in TG/AP).",
+            "te": "కుటుంబ సభ్యులు మరియు చిరునామా వివరాలను చూపించే రేషన్ / రైస్ కార్డు కాపీ.",
+            "hi": "परिवार के सदस्यों और पते का विवरण दिखाने वाला राशन / खाद्य सुरक्षा कार्ड।"
+          },
+          "whereToGet": {
+            "en": "State Civil Supplies / EPDS portal or original household Ration/Rice Card",
+            "te": "రాష్ట్ర పౌర సరఫరాల పోర్టల్ (EPDS) లేదా అసలు కుటుంబ కార్డు",
+            "hi": "राज्य खाद्य एवं नागरिक आपूर्ति पोर्टल या मूल पारिवारिक राशन कार्ड"
+          }
+        },
+        {
+          "id": "doc_address_proof",
+          "mandatoryRule": "always",
+          "verificationStatus": "verified",
+          "issuingAuthority": "State Revenue Department",
+          "sourceUrl": "https://services.india.gov.in/",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "Address Proof (Electricity Bill / House Tax / Rental Agreement)",
+            "te": "చిరునామా రుజువు (కరెంట్ బిల్లు / ఇంటి పన్ను / అద్దె ఒప్పందం)",
+            "hi": "पते का प्रमाण (बिजली बिल / गृह कर / किराया समझौता)"
+          },
+          "description": {
+            "en": "Recent utility bill or municipal/panchayat receipt confirming current local residence.",
+            "te": "మీ ప్రస్తుత నివాసాన్ని నిర్ధారించే ఇటీవలి కరెంట్ బిల్లు లేదా పంచాయతీ/మునిసిపల్ రసీదు.",
+            "hi": "वर्तमान निवास स्थान की पुष्टि करने वाला हाल का बिजली बिल या नगर/पंचायत रसीद।"
+          },
+          "whereToGet": {
+            "en": "Recent electricity bill, Gram Panchayat / Municipal receipt, or registered lease",
+            "te": "ఇటీవలి కరెంట్ బిల్లు, గ్రామ పంచాయతీ / మునిసిపల్ రసీదు",
+            "hi": "हाल का बिजली बिल, ग्राम पंचायत / नगर निगम रसीद या किराया अनुबंध"
+          }
+        },
+        {
+          "id": "doc_photo",
+          "mandatoryRule": "always",
+          "verificationStatus": "provisional_demo",
+          "issuingAuthority": "Local Counter Practice (varies by portal)",
+          "sourceUrl": "",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "Passport-Size Photographs (1–2 Copies)",
+            "te": "పాస్‌పోర్ట్ సైజు ఫోటోలు (1–2 కాపీలు)",
+            "hi": "पासपोर्ट आकार के फोटो (1–2 प्रतियां)"
+          },
+          "description": {
+            "en": "Provisional demo check: paper forms and some offline counters ask for a recent passport photo affixed to the form.",
+            "te": "తాత్కాలిక డెమో నియమం: కాగితపు ఫారాలు మరియు కొన్ని కౌంటర్లలో ఇటీవలి పాస్‌పోర్ట్ ఫోటో అడుగుతారు.",
+            "hi": "अस्थायी डेमो नियम: कागजी फॉर्म और कुछ काउंटरों पर हाल की पासपोर्ट फोटो मांगी जाती है।"
+          },
+          "whereToGet": {
+            "en": "Any local photo studio (check if your portal captures a live webcam photo instead)",
+            "te": "సమీప ఫోటో స్టూడియో (కొన్ని కేంద్రాల్లో లైవ్ ఫోటో తీసుకుంటారు)",
+            "hi": "कोई भी स्थानीय फोटो स्टूडियो (ऑनलाइन पोर्टल पर लाइव फोटो भी ली जा सकती है)"
+          }
+        },
+        {
+          "id": "doc_income_proof",
+          "mandatoryRule": "if_income_or_occupation",
+          "verificationStatus": "provisional_demo",
+          "issuingAuthority": "Provisional Rule (Confirm with Local Tahsildar)",
+          "sourceUrl": "",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "Supporting Income Proof (Salary Slip / Wage or Agriculture Note)",
+            "te": "ఆదాయ రుజువు (జీతం స్లిప్ / వ్యవసాయ లేదా ఆదాయ అఫిడవిట్)",
+            "hi": "आय प्रमाण (वेतन पर्ची / कृषि या आय शपथ पत्र)"
+          },
+          "description": {
+            "en": "Provisional demo rule: salaried applicants are often asked for payslips or Form-16; agricultural/informal earners rely on Revenue Inspector / VRO verification.",
+            "te": "తాత్కాలిక డెమో నియమం: ఉద్యోగులకు జీతం స్లిప్ అవసరం కావచ్చు; రైతులు/ఇతరులకు VRO/RI తనిఖీ ఉంటుంది.",
+            "hi": "अस्थायी डेमो नियम: वेतनभोगी से वेतन पर्ची मांगी जा सकती है; कृषि/अन्य मामलों में राजस्व निरीक्षक जांच करते हैं।"
+          },
+          "whereToGet": {
+            "en": "Employer HR / Salary Slip or local Revenue Inspector enquiry",
+            "te": "యజమాని కార్యాలయం లేదా స్థానిక రెవెన్యూ అధికారి తనిఖీ",
+            "hi": "नियोक्ता कार्यालय या स्थानीय राजस्व अधिकारी जांच"
+          }
+        },
+        {
+          "id": "doc_bonafide",
+          "mandatoryRule": "if_student_purpose",
+          "verificationStatus": "provisional_demo",
+          "issuingAuthority": "Provisional Rule (Scholarship / Education Purposes)",
+          "sourceUrl": "",
+          "lastVerifiedDate": "2026-12-01",
+          "applicableAuthorityIds": [],
+          "title": {
+            "en": "School / College Bonafide or Fee Receipt",
+            "te": "స్కూల్ / కాలేజీ బోనఫైడ్ లేదా ఫీజు రసీదు",
+            "hi": "स्कूल / कॉलेज बोनाफाइड या शुल्क रसीद"
+          },
+          "description": {
+            "en": "Provisional demo rule: triggered when Purpose mentions Scholarship or College. Not all Tehsildar offices require this for issuing an Income Certificate.",
+            "te": "తాత్కాలిక డెమో నియమం: ఉద్దేశ్యంలో స్కాలర్‌షిప్ ఉన్నప్పుడు సూచించబడుతుంది. అన్ని కార్యాలయాల్లో తప్పనిసరి కాకపోవచ్చు.",
+            "hi": "अस्थायी डेमो नियम: उद्देश्य में छात्रवृत्ति होने पर दिखाया जाता है। सभी कार्यालयों में यह अनिवार्य नहीं होता।"
+          },
+          "whereToGet": {
+            "en": "Your school or college office (carry if applying under student scholarship)",
+            "te": "మీ పాఠశాల లేదా కళాశాల కార్యాలయం",
+            "hi": "आपके स्कूल या कॉलेज का कार्यालय"
+          }
+        }
+      ]
+    },
+    {
+      "id": "caste_certificate",
+      "supported": false,
+      "title": {
+        "en": "Caste / Community Certificate",
+        "te": "కుల ధృవీకరణ పత్రం",
+        "hi": "जाति प्रमाण पत्र"
+      },
+      "department": {
+        "en": "Revenue Department • Unsupported (Coming Soon)",
+        "te": "రెవెన్యూ శాఖ • మద్దతు లేదు (త్వరలో)",
+        "hi": "राजस्व विभाग • असमर्थित (जल्द आ रहा है)"
+      },
+      "description": {
+        "en": "Community verification form support is currently not enabled in this release.",
+        "te": "కుల ధృవీకరణ ఫారం సహాయం ప్రస్తుతం ఈ వెర్షన్‌లో అందుబాటులో లేదు.",
+        "hi": "जाति प्रमाण पत्र फॉर्म सहायता इस संस्करण में अभी उपलब्ध नहीं है।"
+      },
+      "estimatedTime": {
+        "en": "Unsupported",
+        "te": "మద్దతు లేదు",
+        "hi": "असमर्थित"
+      },
+      "detectionKeywords": [],
+      "fields": [],
+      "requiredDocuments": []
+    },
+    {
+      "id": "residence_certificate",
+      "supported": false,
+      "title": {
+        "en": "Residence / Domicile Certificate",
+        "te": "నివాస ధృవీకరణ పత్రం",
+        "hi": "निवास / मूल निवास प्रमाण पत्र"
+      },
+      "department": {
+        "en": "Revenue Department • Unsupported (Coming Soon)",
+        "te": "రెవెన్యూ శాఖ • మద్దతు లేదు (త్వరలో)",
+        "hi": "राजस्व विभाग • असमर्थित (जल्द आ रहा है)"
+      },
+      "description": {
+        "en": "Domicile and local status form support is currently not enabled in this release.",
+        "te": "నివాస ధృవీకరణ ఫారం సహాయం ప్రస్తుతం అందుబాటులో లేదు.",
+        "hi": "निवास प्रमाण पत्र सहायता अभी उपलब्ध नहीं है।"
+      },
+      "estimatedTime": {
+        "en": "Unsupported",
+        "te": "మద్దతు లేదు",
+        "hi": "असमर्थित"
+      },
+      "detectionKeywords": [],
+      "fields": [],
+      "requiredDocuments": []
+    }
+  ]
+}

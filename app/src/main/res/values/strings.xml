@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FormSaathi</string>
+    <string name="tagline">Government Forms Made Simple. In Your Language.</string>
+    <string name="cd_app_logo">FormSaathi app logo</string>
+    <string name="cd_hero_illustration">Illustration of smartphone scanning a government form with multilingual voice assistance</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_speak">Listen to explanation</string>
+    <string name="cd_stop_speak">Stop voice playback</string>
+    <string name="cd_scanned_preview">Scanned form preview</string>
+</resources>

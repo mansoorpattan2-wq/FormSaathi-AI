@@ -1,0 +1,6 @@
+{
+  "name": "FormSaathi",
+  "description": "Government Forms Made Simple. In Your Language. Offline form scanner, multilingual field guide, voice assistant, and document readiness checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
